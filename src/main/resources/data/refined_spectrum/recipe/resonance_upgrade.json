@@ -1,0 +1,9 @@
+{
+  "type": "refinedstorage:upgrade_with_enchanted_book",
+  "enchantment": "spectrum:resonance",
+  "level": 1,
+  "result": {
+    "id": "refined_spectrum:resonance_upgrade",
+    "count": 1
+  }
+}

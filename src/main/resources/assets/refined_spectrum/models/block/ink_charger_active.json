@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "refined_spectrum:block/ink_charger_active"
+  }
+}

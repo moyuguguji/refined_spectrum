@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "refinedstorage:storage_housing" },
+    { "item": "refined_spectrum:4096k_ink_storage_part" }
+  ],
+  "result": {
+    "id": "refined_spectrum:4096k_ink_storage_disk",
+    "count": 1
+  }
+}

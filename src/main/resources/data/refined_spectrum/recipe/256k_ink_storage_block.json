@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QPQ",
+    "QCQ",
+    "QRQ"
+  ],
+  "key": {
+    "Q": { "item": "refinedstorage:quartz_enriched_iron" },
+    "P": { "item": "refined_spectrum:256k_ink_storage_part" },
+    "C": { "item": "refinedstorage:machine_casing" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "result": {
+    "id": "refined_spectrum:256k_ink_storage_block",
+    "count": 1
+  }
+}

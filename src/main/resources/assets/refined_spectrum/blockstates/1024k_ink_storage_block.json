@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "refined_spectrum:block/1024k_ink_storage_block"
+    }
+  }
+}

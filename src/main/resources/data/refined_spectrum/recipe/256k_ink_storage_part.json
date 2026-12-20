@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "OPO",
+    "SRS",
+    "OSO"
+  ],
+  "key": {
+    "O": { "item": "refinedstorage:basic_processor" },
+    "P": { "item": "spectrum:amethyst_powder" },
+    "S": { "item": "refined_spectrum:64k_ink_storage_part" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "result": {
+    "id": "refined_spectrum:256k_ink_storage_part",
+    "count": 1
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.refinedspectrum.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractGridContainerMenuMixin",
+    "AbstractTaskPatternAccessor",
+    "AutocrafterBlockEntityMixin",
+    "AutocraftingNetworkComponentImplAccessor",
+    "BlockBreakDestructorToolHandMixin",
+    "CinderhearthBlockEntityAccessor",
+    "CraftingTreeMixin",
+    "DestructorResonanceUpgradeMixin",
+    "EnchanterBlockEntityAccessor",
+    "EnchanterOutputMixin",
+    "ExternalTaskPatternMixin",
+    "FusionShrineBlockEntityAccessor",
+    "FusionShrineOutputMixin",
+    "FusionShrineRecipeAccessor",
+    "PastelNodeBlockEntityAccessor",
+    "PastelNodeBlockMixin",
+    "PastelNodeCableMixin",
+    "PatternGridBlockEntityMixin",
+    "PatternGridContainerMenuMixin",
+    "PatternItemMixin",
+    "PedestalBlockEntityAccessor",
+    "PedestalBlockMixin",
+    "PedestalOutputMixin",
+    "PotionWorkshopBlockEntityAccessor",
+    "SlotAccessor",
+    "SpectrumMachineCableMixin",
+    "SpiritInstillerBlockEntityAccessor",
+    "SpiritInstillerOutputMixin",
+    "TaskImplMixin"
+  ],
+  "client": [
+    "PatternGridScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

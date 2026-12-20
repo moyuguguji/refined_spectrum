@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "GRG",
+    "SGS"
+  ],
+  "key": {
+    "S": { "item": "refinedstorage:silicon" },
+    "E": { "item": "refinedstorage:quartz_enriched_iron" },
+    "G": { "item": "spectrum:topaz_powder" },
+    "R": { "tag": "c:dusts/redstone" }
+  },
+  "result": {
+    "id": "refined_spectrum:64k_ink_storage_part",
+    "count": 1
+  }
+}

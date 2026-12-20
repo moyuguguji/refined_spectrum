@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "QIQ",
+    "ACA",
+    "QPQ"
+  ],
+  "key": {
+    "Q": { "item": "refinedstorage:quartz_enriched_iron" },
+    "I": { "item": "spectrum:topaz_shard" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "C": { "item": "refinedstorage:machine_casing" },
+    "P": { "item": "refinedstorage:improved_processor" }
+  },
+  "result": {
+    "id": "refined_spectrum:ink_charger",
+    "count": 1
+  }
+}

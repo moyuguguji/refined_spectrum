@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "refined_spectrum:block/ink_charger_inactive"
+    },
+    "active=true": {
+      "model": "refined_spectrum:block/ink_charger_active"
+    }
+  }
+}

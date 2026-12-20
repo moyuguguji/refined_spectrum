@@ -1,0 +1,4 @@
+{
+  "type": "refined_spectrum:ink_storage_disk_upgrade",
+  "to": "1024k"
+}

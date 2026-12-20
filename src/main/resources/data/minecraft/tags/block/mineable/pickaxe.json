@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "refined_spectrum:64k_ink_storage_block",
+    "refined_spectrum:256k_ink_storage_block",
+    "refined_spectrum:1024k_ink_storage_block",
+    "refined_spectrum:4096k_ink_storage_block",
+    "refined_spectrum:creative_ink_storage_block",
+    "refined_spectrum:ink_charger"
+  ]
+}
