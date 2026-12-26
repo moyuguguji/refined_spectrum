@@ -6,7 +6,7 @@
 
 ## 中文简介
 
-适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的联动附属模组，打通 **Spectrum（光谱）** 与 **Refined Storage 2（精致存储 2）**。
+适用于 **Minecraft 1.21.1 (NeoForge 21.1.267)** 的联动附属模组，打通 **[Spectrum（光谱）](https://modrinth.com/mod/spectrum)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/spectrum)）与 **[Refined Storage 2（精致存储 2）](https://modrinth.com/mod/refined-storage)**（[CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage)）。
 
 ### 主要功能
 - **墨水存储（Ink Storage）**：在 RS2 网络中直接存储和管理 Spectrum 墨水资源。
@@ -33,7 +33,7 @@
 
 ## English
 
-An addon mod for **Minecraft 1.21.1 (NeoForge 21.1.267)** bridging **Spectrum** and **Refined Storage 2**.
+An addon mod for **Minecraft 1.21.1 (NeoForge 21.1.267)** bridging **[Spectrum](https://modrinth.com/mod/spectrum)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/spectrum)) and **[Refined Storage 2](https://modrinth.com/mod/refined-storage)** ([CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage)).
 
 ### Key Features
 - **Ink Storage**: Store and manage Spectrum Ink directly inside Refined Storage 2 networks.
